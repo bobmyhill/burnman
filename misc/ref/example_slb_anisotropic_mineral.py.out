@@ -1,0 +1,6 @@
+Forsterite at 10 GPa and 1200 K
+Scalar EoS consistency check passed? True
+Anisotropic EoS consistency check passed? False
+Isothermal bulk modulus from the scalar EoS = 152.87 GPa
+Voigt contraction of the stiffness tensor   = 152.87 GPa
+Reuss response under hydrostatic stress     = 146.92 GPa
