@@ -223,6 +223,9 @@ class AnisotropicMineral(Mineral, AnisotropicMaterial):
                 f"{Psi_Voigt0}"
             )
 
+        self._initialize_mineral(isotropic_mineral, cell_parameters)
+
+    def _initialize_mineral(self, isotropic_mineral, cell_parameters):
         # cell_vectors is the transpose of the cell tensor M
         self.cell_vectors_0 = cell_parameters_to_vectors(
             cell_parameters, self.frame_convention

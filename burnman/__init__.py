@@ -237,6 +237,7 @@ __lazy_modules__ = [
     "burnman.classes.anisotropy",
     "burnman.classes.anisotropicmineral",
     "burnman.classes.anisotropicsolution",
+    "burnman.classes.slb_anisotropicmineral",
     "burnman.classes.mineral_helpers",
     "burnman.classes.composition",
     "burnman.classes.layer",
@@ -274,6 +275,7 @@ from .classes.anisotropicmineral import cell_parameters_to_vectors
 from .classes.anisotropicmineral import cell_vectors_to_parameters
 from .classes.anisotropicsolution import AnisotropicSolution, RelaxedAnisotropicSolution
 from .classes.hyperelastic import HyperelasticMineral
+from .classes.slb_anisotropicmineral import SLBAnisotropicMineral
 from .classes.mineral_helpers import HelperLowHighPressureRockTransition
 from .classes.mineral_helpers import HelperSpinTransition
 from .classes.mineral_helpers import HelperRockSwitcher
